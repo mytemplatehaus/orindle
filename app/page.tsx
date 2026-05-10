@@ -25,10 +25,10 @@ export default function Home() {
         "url": "https://orindle.com/",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://i.imgur.com/YYKXsl6.png",
+          "url": "https://i.imgur.com/xG53YfG.png",
           "caption": "Orindle Logo"
         },
-        "image": "https://i.imgur.com/YYKXsl6.png",
+        "image": "https://i.imgur.com/xG53YfG.png",
         "slogan": "Premium websites that turn visitors into clients",
         "email": "tejas@orindle.com"
       },
@@ -49,7 +49,7 @@ export default function Home() {
         "url": "https://orindle.com/",
         "description": "We build premium, conversion-focused websites for service businesses, creators, consultants, and brands.",
         "email": "tejas@orindle.com",
-        "image": "https://i.imgur.com/YYKXsl6.png",
+        "image": "https://i.imgur.com/xG53YfG.png",
         "parentOrganization": {
            "@id": "https://orindle.com/#organization"
         }

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     siteName: 'Orindle',
     images: [
       {
-        url: 'https://i.imgur.com/YYKXsl6.png',
+        url: 'https://i.imgur.com/xG53YfG.png',
         width: 1200,
         height: 630,
         alt: 'Orindle - Privacy Policy',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: 'summary',
     title: 'Privacy Policy | Orindle',
     description: 'Read the Privacy Policy for Orindle to learn how we collect, use, and protect your data.',
-    images: ['https://i.imgur.com/YYKXsl6.png'],
+    images: ['https://i.imgur.com/xG53YfG.png'],
   },
   robots: {
     index: true,

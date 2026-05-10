@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     siteName: 'Orindle',
     images: [
       {
-        url: 'https://i.imgur.com/YYKXsl6.png',
+        url: 'https://i.imgur.com/xG53YfG.png',
         width: 1200,
         height: 630,
         alt: 'Orindle - Terms of Service',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary',
     title: 'Terms of Service | Orindle',
     description: 'Read the Terms of Service for Orindle to understand the rules and guidelines for using our services.',
-    images: ['https://i.imgur.com/YYKXsl6.png'],
+    images: ['https://i.imgur.com/xG53YfG.png'],
   },
   robots: {
     index: true,

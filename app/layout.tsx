@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     description: 'We build premium, conversion-focused websites for service businesses, creators, consultants, and brands that want more leads and bookings.',
     images: [
       {
-        url: 'https://i.imgur.com/YYKXsl6.png',
+        url: 'https://i.imgur.com/xG53YfG.png',
         width: 1200,
         height: 630,
         alt: 'Orindle - Premium Websites',
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Orindle™ | Premium Websites That Turn Visitors Into Clients',
     description: 'We build premium, conversion-focused websites for service businesses, creators, consultants, and brands that want more leads and bookings.',
-    images: ['https://i.imgur.com/YYKXsl6.png'],
+    images: ['https://i.imgur.com/xG53YfG.png'],
   },
   robots: {
     index: true,
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: 'https://i.imgur.com/YYKXsl6.png',
+    icon: 'https://i.imgur.com/xG53YfG.png',
   },
 };
 
